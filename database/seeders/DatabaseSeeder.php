@@ -19,5 +19,16 @@ class DatabaseSeeder extends Seeder
         $this->call([UserSeeder::class]);
 
         $this->call([SystemSettingSeeder::class]);
+
+        $this->call([BusinessUnitSeeder::class]);
+        $this->call([AreaSeeder::class]);
+        $this->call([ChannelSeeder::class]);
+        $this->call([DiscountSeeder::class]);
+        $this->call([RegionSeeder::class]);
+        $this->call([InvoiceTermSeeder::class]);
+        $this->call([ProductSeeder::class]);
+        $this->call([PriceCodeSeeder::class]);
+        $this->call([AccountSeeder::class]);
+        // $this->call([BranchSeeder::class]);
     }
 }

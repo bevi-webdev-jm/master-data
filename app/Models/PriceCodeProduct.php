@@ -14,6 +14,7 @@ class PriceCodeProduct extends Model
 
     protected $fillable = [
         'price_code_id',
+        'business_unit_id',
         'product_id',
         'price',
         'price_basis',
@@ -30,6 +31,10 @@ class PriceCodeProduct extends Model
 
     public function price_code() {
         return $this->belongsTo('App\Models\PriceCode');
+    }
+
+    public function business_unit() {
+        return $this->belongsTo('App\Models\BusinessUnit');
     }
 
     public function product() {

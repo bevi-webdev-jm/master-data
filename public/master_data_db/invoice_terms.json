@@ -1,0 +1,40 @@
+[
+{"type":"header","version":"5.2.2","comment":"Export to JSON plugin for PHPMyAdmin"},
+{"type":"database","name":"kojiesanadmin_sms"},
+{"type":"table","name":"invoice_terms","database":"kojiesanadmin_sms","data":
+[
+{"id":"1","term_code":"1","description":"COD","discount":null,"discount_days":null,"due_days":"1","created_at":"2022-09-30 00:00:56","updated_at":"2022-09-30 00:00:56","deleted_at":null},
+{"id":"2","term_code":"2","description":"7 DAYS","discount":null,"discount_days":null,"due_days":"7","created_at":"2022-09-30 00:00:56","updated_at":"2022-09-30 00:00:56","deleted_at":null},
+{"id":"3","term_code":"3","description":"15 DAYS","discount":null,"discount_days":null,"due_days":"15","created_at":"2022-09-30 00:00:56","updated_at":"2022-09-30 00:00:56","deleted_at":null},
+{"id":"4","term_code":"4","description":"30 DAYS","discount":null,"discount_days":null,"due_days":"30","created_at":"2022-09-30 00:00:56","updated_at":"2022-09-30 00:00:56","deleted_at":null},
+{"id":"5","term_code":"5","description":"45 DAYS","discount":null,"discount_days":null,"due_days":"45","created_at":"2022-09-30 00:00:56","updated_at":"2022-09-30 00:00:56","deleted_at":null},
+{"id":"6","term_code":"6","description":"60 DAYS","discount":null,"discount_days":null,"due_days":"60","created_at":"2022-09-30 00:00:56","updated_at":"2022-09-30 00:00:56","deleted_at":null},
+{"id":"7","term_code":"7","description":"30 DAYS PDC","discount":null,"discount_days":null,"due_days":"30","created_at":"2022-09-30 00:00:56","updated_at":"2022-09-30 00:00:56","deleted_at":null},
+{"id":"8","term_code":"8","description":"60 DAYS PDC","discount":null,"discount_days":null,"due_days":"60","created_at":"2022-09-30 00:00:56","updated_at":"2022-09-30 00:00:56","deleted_at":null},
+{"id":"9","term_code":"9","description":"75 DAYS","discount":null,"discount_days":null,"due_days":"75","created_at":"2022-09-30 00:00:56","updated_at":"2022-09-30 00:00:56","deleted_at":null},
+{"id":"10","term_code":"10","description":"90 DAYS","discount":null,"discount_days":null,"due_days":"90","created_at":"2022-09-30 00:00:56","updated_at":"2022-09-30 00:00:56","deleted_at":null},
+{"id":"11","term_code":"11","description":"120 DAYS","discount":null,"discount_days":null,"due_days":"120","created_at":"2022-09-30 00:00:57","updated_at":"2022-09-30 00:00:57","deleted_at":null},
+{"id":"12","term_code":"12","description":"CBD","discount":null,"discount_days":null,"due_days":"1","created_at":"2022-09-30 00:00:57","updated_at":"2022-09-30 00:00:57","deleted_at":null},
+{"id":"13","term_code":"13","description":"CASH PAYMENT","discount":null,"discount_days":null,"due_days":"1","created_at":"2022-09-30 00:00:57","updated_at":"2022-09-30 00:00:57","deleted_at":null},
+{"id":"14","term_code":"14","description":"CONSIGNMENT","discount":null,"discount_days":null,"due_days":"30","created_at":"2022-09-30 00:00:57","updated_at":"2022-09-30 00:00:57","deleted_at":null},
+{"id":"15","term_code":"15","description":"37 DAYS","discount":null,"discount_days":null,"due_days":"37","created_at":"2022-09-30 00:00:57","updated_at":"2022-09-30 00:00:57","deleted_at":null},
+{"id":"16","term_code":"16","description":"33 DAYS","discount":null,"discount_days":null,"due_days":"33","created_at":"2022-09-30 00:00:57","updated_at":"2022-09-30 00:00:57","deleted_at":null},
+{"id":"17","term_code":"17","description":"9 DAYS","discount":null,"discount_days":null,"due_days":"9","created_at":"2022-09-30 00:00:57","updated_at":"2022-09-30 00:00:57","deleted_at":null},
+{"id":"18","term_code":"18","description":"62 DAYS","discount":null,"discount_days":null,"due_days":"62","created_at":"2022-09-30 00:00:57","updated_at":"2022-09-30 00:00:57","deleted_at":null},
+{"id":"19","term_code":"19","description":"5 DAYS","discount":null,"discount_days":null,"due_days":"5","created_at":"2022-09-30 00:00:57","updated_at":"2022-09-30 00:00:57","deleted_at":null},
+{"id":"20","term_code":"20","description":"50 DAYS","discount":null,"discount_days":null,"due_days":"50","created_at":"2022-09-30 00:00:57","updated_at":"2022-09-30 00:00:57","deleted_at":null},
+{"id":"21","term_code":"21","description":"45 DAYS PDC","discount":null,"discount_days":null,"due_days":"45","created_at":"2022-09-30 00:00:57","updated_at":"2022-09-30 00:00:57","deleted_at":null},
+{"id":"22","term_code":"01","description":"COD","discount":"0.00","discount_days":"0","due_days":"1","created_at":null,"updated_at":null,"deleted_at":null},
+{"id":"23","term_code":"02","description":"7 DAYS","discount":"0.00","discount_days":"0","due_days":"7","created_at":null,"updated_at":null,"deleted_at":null},
+{"id":"24","term_code":"03","description":"15 DAYS","discount":"0.00","discount_days":"0","due_days":"15","created_at":null,"updated_at":null,"deleted_at":null},
+{"id":"25","term_code":"04","description":"30 DAYS","discount":"0.00","discount_days":"0","due_days":"30","created_at":null,"updated_at":null,"deleted_at":null},
+{"id":"26","term_code":"05","description":"45 DAYS","discount":"0.00","discount_days":"0","due_days":"45","created_at":null,"updated_at":null,"deleted_at":null},
+{"id":"27","term_code":"06","description":"60 DAYS","discount":"0.00","discount_days":"0","due_days":"60","created_at":null,"updated_at":null,"deleted_at":null},
+{"id":"28","term_code":"07","description":"30 DAYS PDC","discount":"0.00","discount_days":"0","due_days":"30","created_at":null,"updated_at":null,"deleted_at":null},
+{"id":"29","term_code":"08","description":"60 DAYS PDC","discount":"0.00","discount_days":"0","due_days":"60","created_at":null,"updated_at":null,"deleted_at":null},
+{"id":"30","term_code":"09","description":"75 DAYS","discount":"0.00","discount_days":"0","due_days":"75","created_at":null,"updated_at":null,"deleted_at":null},
+{"id":"31","term_code":"22","description":"CWO","discount":"0.00","discount_days":"0","due_days":"0","created_at":null,"updated_at":null,"deleted_at":null},
+{"id":"32","term_code":"23","description":"COD-1","discount":"0.00","discount_days":"0","due_days":"7","created_at":null,"updated_at":null,"deleted_at":null}
+]
+}
+]

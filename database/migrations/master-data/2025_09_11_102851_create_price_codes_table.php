@@ -13,13 +13,8 @@ return new class extends Migration
     {
         Schema::create('price_codes', function (Blueprint $table) {
             $table->id();
-            $table->unsignedBigInteger('business_unit_id')->nullable();
             $table->string('code');
             $table->timestamps();
-
-            $table->foreign('business_unit_id')
-                ->references('id')->on('business_units')
-                ->onDelete('cascade');
             
             $table->softDeletes();
         });

@@ -16,6 +16,7 @@ return new class extends Migration
             $table->unsignedBigInteger('business_unit_id')->nullable();
             $table->unsignedBigInteger('discount_id')->nullable();
             $table->unsignedBigInteger('price_code_id')->nullable();
+            $table->unsignedBigInteger('invoice_term_id')->nullable();
             $table->string('account_code');
             $table->string('account_name');
             $table->string('short_name')->nullable();
@@ -31,6 +32,10 @@ return new class extends Migration
 
             $table->foreign('price_code_id')
                 ->references('id')->on('price_codes')
+                ->onDelete('cascade');
+
+            $table->foreign('invoice_term_id')
+                ->references('id')->on('invoice_terms')
                 ->onDelete('cascade');
 
             $table->softDeletes();
