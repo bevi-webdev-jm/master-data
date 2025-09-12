@@ -1,0 +1,14 @@
+[
+{"type":"header","version":"5.2.2","comment":"Export to JSON plugin for PHPMyAdmin"},
+{"type":"database","name":"kojiesanadmin_sms"},
+{"type":"table","name":"areas","database":"kojiesanadmin_sms","data":
+[
+{"id":"1","area_code":"NL","area_name":"NORTH LUZON","created_at":"2022-10-11 00:27:27","updated_at":"2022-10-11 00:27:27"},
+{"id":"2","area_code":"GMA","area_name":"GMA","created_at":"2022-10-11 00:27:27","updated_at":"2022-10-11 00:27:27"},
+{"id":"3","area_code":"VIS","area_name":"VISAYAS","created_at":"2022-10-11 00:27:27","updated_at":"2022-10-11 00:27:27"},
+{"id":"4","area_code":"MIN","area_name":"MINDANAO","created_at":"2022-10-11 00:27:27","updated_at":"2022-10-11 00:27:27"},
+{"id":"5","area_code":"SL","area_name":"SOUTH LUZON","created_at":"2022-10-11 00:27:27","updated_at":"2022-10-11 00:27:27"},
+{"id":"6","area_code":"OT","area_name":"OTHER","created_at":"2022-10-11 00:27:27","updated_at":"2022-10-11 00:27:27"}
+]
+}
+]

@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
 use App\Notifications\TestNotification;
+use Illuminate\Support\Facades\File;
 
 class HomeController extends Controller
 {
@@ -24,6 +25,14 @@ class HomeController extends Controller
      */
     public function index()
     {
+        $path = public_path('master_data_db/discounts.json');
+        if (!File::exists($path)) {
+            abort(404, "File not found.");
+        }
+        $data = File::json($path);
+
+        dd($data);
+
         return view('home');
     }
 }

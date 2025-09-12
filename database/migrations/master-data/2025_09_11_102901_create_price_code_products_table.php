@@ -14,6 +14,7 @@ return new class extends Migration
         Schema::create('price_code_products', function (Blueprint $table) {
             $table->id();
             $table->unsignedBigInteger('price_code_id')->nullable();
+            $table->unsignedBigInteger('business_unit_id')->nullable();
             $table->unsignedBigInteger('product_id')->nullable();
             $table->decimal('price', 15, 2)->default(0);
             $table->string('price_basis')->nullable();
@@ -22,6 +23,10 @@ return new class extends Migration
 
             $table->foreign('price_code_id')
                 ->references('id')->on('price_codes')
+                ->onDelete('cascade');
+
+            $table->foreign('business_unit_id')
+                ->references('id')->on('business_units')
                 ->onDelete('cascade');
             
             $table->foreign('product_id')

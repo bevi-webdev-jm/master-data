@@ -19,6 +19,7 @@
         "laravelcollective/html": "^6.4",
         "livewire/livewire": "^3.5",
         "rap2hpoutre/laravel-log-viewer": "^2.5",
+        "salsify/json-streaming-parser": "^8.3",
         "silviolleite/laravelpwa": "^2.0",
         "spatie/laravel-activitylog": "^4.10",
         "spatie/laravel-html": "^3.5",

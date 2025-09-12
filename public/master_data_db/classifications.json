@@ -1,0 +1,30 @@
+[
+{"type":"header","version":"5.2.2","comment":"Export to JSON plugin for PHPMyAdmin"},
+{"type":"database","name":"kojiesanadmin_sms"},
+{"type":"table","name":"classifications","database":"kojiesanadmin_sms","data":
+[
+{"id":"1","classification_name":"SUPERMARKET","classification_code":"SM","created_at":"2022-10-11 00:19:45","updated_at":"2022-10-11 00:19:45"},
+{"id":"2","classification_name":"GROCERY","classification_code":"GR","created_at":"2022-10-11 00:19:45","updated_at":"2022-10-11 00:19:45"},
+{"id":"3","classification_name":"DEPARTMENT STORE","classification_code":"DE","created_at":"2022-10-11 00:19:45","updated_at":"2022-10-11 00:19:45"},
+{"id":"4","classification_name":"WHOLESALER","classification_code":"WH","created_at":"2022-10-11 00:19:45","updated_at":"2022-10-11 00:19:45"},
+{"id":"5","classification_name":"SARI-SARI STORE","classification_code":"SS","created_at":"2022-10-11 00:19:45","updated_at":"2022-10-11 00:19:45"},
+{"id":"6","classification_name":"E-COM-BEAUTY","classification_code":"EB","created_at":"2022-10-11 00:19:45","updated_at":"2022-10-11 00:19:45"},
+{"id":"7","classification_name":"E-COM-GROCERY","classification_code":"EG","created_at":"2022-10-11 00:19:45","updated_at":"2022-10-11 00:19:45"},
+{"id":"8","classification_name":"CONVENIENCE STORE","classification_code":"CV","created_at":"2022-10-11 00:19:45","updated_at":"2022-10-11 00:19:45"},
+{"id":"9","classification_name":"DRUGSTORE SELF SERVICE MDC","classification_code":"MS","created_at":"2022-10-11 00:19:45","updated_at":"2022-10-11 00:19:45"},
+{"id":"10","classification_name":"DRUGSTORE OVER THE COUNTER MDC","classification_code":"MO","created_at":"2022-10-11 00:19:45","updated_at":"2022-10-11 00:19:45"},
+{"id":"11","classification_name":"DRUGSTORE SELF SERVICE WPC","classification_code":"WS","created_at":"2022-10-11 00:19:45","updated_at":"2022-10-11 00:19:45"},
+{"id":"12","classification_name":"DRUGSTORE OVER THE COUNTER WPC","classification_code":"WO","created_at":"2022-10-11 00:19:45","updated_at":"2022-10-11 00:19:45"},
+{"id":"13","classification_name":"DRUGSTORE - SS","classification_code":"DS","created_at":"2022-10-11 00:19:45","updated_at":"2022-10-26 16:10:47"},
+{"id":"14","classification_name":"DRUGSTORE - OTC","classification_code":"DO","created_at":"2022-10-11 00:19:45","updated_at":"2022-10-26 16:10:38"},
+{"id":"15","classification_name":"DRUGSTORE DEPARTMENT STORE - WPC","classification_code":"WD","created_at":"2022-10-11 00:19:45","updated_at":"2022-10-11 00:19:45"},
+{"id":"16","classification_name":"HEAD OFFICE","classification_code":"HO","created_at":"2022-10-11 00:19:45","updated_at":"2022-10-11 00:19:45"},
+{"id":"17","classification_name":"OTHERS","classification_code":"OT","created_at":"2022-10-11 00:19:45","updated_at":"2022-10-11 00:19:45"},
+{"id":"18","classification_name":"PUBLIC MARKET","classification_code":"PM","created_at":"2022-10-11 00:19:45","updated_at":"2022-10-11 00:19:45"},
+{"id":"19","classification_name":"MINIMART","classification_code":"MM","created_at":"2022-10-26 16:11:15","updated_at":"2022-10-26 16:11:15"},
+{"id":"20","classification_name":"HYPERMARKET","classification_code":"HM","created_at":"2022-10-26 16:11:27","updated_at":"2022-10-26 16:11:27"},
+{"id":"21","classification_name":"NULL","classification_code":"NULL","created_at":"2023-05-03 23:56:29","updated_at":"2023-05-03 23:56:29"},
+{"id":"22","classification_name":"SUB DISTRIBUTOR","classification_code":"SUBD","created_at":"2023-05-03 23:58:41","updated_at":"2023-05-03 23:58:41"}
+]
+}
+]
