@@ -28,4 +28,16 @@ class Account extends Model
     {
         return Session::get('db_connection', 'mysql'); // Default to 'mysql' if not set
     }
+
+    public function business_unit() {
+        return $this->belongsTo('App\Models\BusinessUnit');
+    }
+
+    public function discount() {
+        return $this->belongsTo('App\Models\Discount');
+    }
+
+    public function price_code() {
+        return $this->belongsTo('App\Models\PriceCode');
+    }
 }

@@ -14,6 +14,11 @@ return new class extends Migration
         Schema::create('discounts', function (Blueprint $table) {
             $table->id();
             $table->unsignedBigInteger('business_unit_id')->nullable();
+            $table->string('discount_code');
+            $table->string('description')->nullable();
+            $table->decimal('discount_1', 5, 2)->default(0);
+            $table->decimal('discount_2', 5, 2)->default(0);
+            $table->decimal('discount_3', 5, 2)->default(0);
             $table->timestamps();
 
             $table->foreign('business_unit_id')
