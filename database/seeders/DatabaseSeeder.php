@@ -29,6 +29,6 @@ class DatabaseSeeder extends Seeder
         $this->call([ProductSeeder::class]);
         $this->call([PriceCodeSeeder::class]);
         $this->call([AccountSeeder::class]);
-        // $this->call([BranchSeeder::class]);
+        $this->call([BranchSeeder::class]);
     }
 }
